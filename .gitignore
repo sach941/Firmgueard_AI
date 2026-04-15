@@ -1,0 +1,15 @@
+# Data
+data/
+
+# Outputs
+outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Mac system files
+.DS_Store
+
+# Secrets
+.env
