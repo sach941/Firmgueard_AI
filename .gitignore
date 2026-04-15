@@ -13,3 +13,6 @@ __pycache__/
 
 # Secrets
 .env
+
+# gcp key
+firmguardai-gcp-*.json
